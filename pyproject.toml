@@ -1,0 +1,31 @@
+[project]
+name = "cnn-training-platform"
+version = "0.1.0"
+description = "CNN Training Platform for MNIST with real-time visualization"
+requires-python = ">=3.8"
+dependencies = [
+    "fastapi>=0.104.1",
+    "uvicorn[standard]>=0.24.0",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "numpy<2.0.0",
+    "python-multipart>=0.0.6",
+    "websockets>=12.0",
+    "pydantic>=2.5.0",
+    "packaging>=23.2",
+    "setuptools>=69.0.0",
+    "tensorflow>=2.12.0",
+    "matplotlib>=3.7.5",
+    "pandas>=2.0.3",
+    "scipy>=1.10.1",
+    "scikit-learn>=1.3.2",
+    "keras>=2.12.0",
+    "scalar-fastapi>=1.6.2",
+    "bson>=0.5.10",
+    "sqlmodel>=0.0.29",
+    "pydantic-settings>=2.8.1",
+    "loguru>=0.7.3",
+]
+
+[tool.uv]
+package = false
